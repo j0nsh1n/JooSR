@@ -1,0 +1,13 @@
+JooSR
+Copyright 2026 Jonathan Shin
+
+Jonathan Shin decided the design and architecture of JooSR, from research and
+proposals by AI agents, and guides its building. AI agents wrote the code.
+HOW-IT-WAS-MADE.md says how.
+
+The networks and texts in this repository are licensed under the Apache
+License, Version 2.0 (see LICENSE).
+
+The training used pictures and fonts from other people, under their own
+licences. SOURCES.md lists them and credits their makers. Those files are not
+in this repository.
