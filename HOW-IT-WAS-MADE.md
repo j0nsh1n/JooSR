@@ -21,7 +21,7 @@ This was not a clean room. We told the writers to keep to public sources and tri
 - **Papers and standards.** The ones we followed are in [SOURCES.md](SOURCES.md#standards-and-papers-we-followed). A survey of public papers on super-resolution was made to choose directions. Formulas and facts were used, not code.
 - **Kandinsky image and video super-resolution (MIT).** Four source files were read on 2026-12-24 as a reference for how tiling, padding and picture handling can be done. Nothing was copied and no weights were downloaded.
 - **Our own measurements of graphics cards.** They helped to decide which shader instructions to use. The parts about other upscalers were taken out before they were handed over, or the files that hold none were named.
-- **Our own test tool.** It contains other upscalers for comparison. Their source was never opened.
+- **Our own test tool, [gtbench](https://github.com/j0nsh1n/gtbench).** The copy we use for tests also runs other upscalers for comparison. Their source was never opened.
 
 ## Limits
 

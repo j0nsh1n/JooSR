@@ -12,6 +12,7 @@ JooSR is a family of small neural networks that enlarge the frames of games, and
 | How they are trained | Described in [TRAINING.md](TRAINING.md) |
 | The datasets and fonts used | Listed with their makers and licences in [SOURCES.md](SOURCES.md) |
 | Our own tools: the clip makers, the checks and the training code | Described in [TRAINING.md](TRAINING.md#what-we-made-ourselves). The code is private |
+| The tools that score and inspect pictures | Open under the MIT licence, in repositories of their own: [gtbench](https://github.com/j0nsh1n/gtbench) and [Grainspotter](https://github.com/j0nsh1n/grainspotter) |
 | The program that connects JooSR to games, and its app | Private |
 
 So this is an open model. It is not a fully open source project.

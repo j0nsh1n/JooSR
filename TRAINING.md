@@ -35,12 +35,16 @@ We train a larger network first. It is meant as a teacher and will not be posted
 
 ## What we made ourselves
 
-These tools are our own work. Their code is private.
+These tools are our own work. The code of the first three is private.
 
 - **Clip makers.** They draw flat and layered scenes, cut-out shapes, thin objects, wires, signs, pages of text, cartoon looks, sprites and pixel art. Others draw hair, fur, plants and cloth moving in the wind. The newest ones add rough floors, soft shadows, shiny surfaces, noisy light, motion blur, focus blur, film grain and wrong motion data.
 - **The gate.** Before training, it checks the hash of every file and the licence of every source. It also checks that no held-out test picture is in the set. It stops at the first thing that is wrong.
 - **The trainer.** It feeds the clips at the five render sizes and keeps each part of the loss at its share. It can stop and go on later from its last saved state.
-- **The test tool.** It scores a network on test clips that are never used in training. We do not publish or list the test clips, so that they stay unseen.
+
+Two more tools come from the same maker. They are open under the MIT licence:
+
+- **[gtbench](https://github.com/j0nsh1n/gtbench)** draws test pictures and clips whose faults are known exactly, and scores an upscaler against them. It measures flicker, shimmer, ghosting and how long a newly uncovered area stays wrong. We score our networks with it. We also use it to compare the training clips with the test clips, so that no test clip is trained on. We have further test scenes that we do not publish, so that they stay unseen.
+- **[Grainspotter](https://github.com/j0nsh1n/grainspotter)** measures noise and artifacts in a single picture: stray pixels, banding, ringing, repeating patterns, and detail that was lost against a true picture. Each number comes with the checks it passed or failed. It is a separate tool, and JooSR's training does not depend on it.
 
 ## Hardware
 
