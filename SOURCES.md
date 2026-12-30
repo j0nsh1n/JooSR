@@ -1,14 +1,14 @@
-# Sources of the training
+# Training sources
 
-Everything from outside that the training of JooSR uses. We do not hand out these files: you get them from their makers, under their licences. If you use them, please credit their makers. If an asset page has moved, search the maker's website for the asset's title.
+This page lists the outside sources used in JooSR's training. The pictures and fonts are not in this repository. Get them from their makers, under their own licences. If you use them, please credit their makers. If an asset page has moved, search the maker's website for the asset's title.
 
 No picture, frame or output of any other upscaler was used in training. The training pictures are the ones below and clips and pictures we draw ourselves.
 
 ## Pictures: Poly Haven (CC0 1.0)
 
-130 surface scans and 63 panoramas, 193 assets in all (the download plan names 70 panoramas for training, and the set uses 63), from [Poly Haven](https://polyhaven.com). Poly Haven licenses its assets as CC0 1.0 and, in its FAQ read on 2026-12-25, allows training AI models; its API is free for any purpose. Licence page: https://polyhaven.com/license.
+The training set uses 193 assets from [Poly Haven](https://polyhaven.com): 130 surface scans and 63 panoramas. The download plan names 70 panoramas for training, and the set uses 63. Poly Haven licenses its assets as CC0 1.0 and, in its FAQ read on 2026-12-25, allows training AI models; its API is free for any purpose. Licence page: https://polyhaven.com/license.
 
-Use: crops and views of these assets are the source pictures of the training set. What we changed: we cut tiles and views, resize them, and add the degradations the training needs. Date read: 2026-12-25 for all of them. The files are pinned by hash in the training set's record, so a different download is noticed.
+Use: crops and views of these assets are the source pictures of the training set. What we changed: we cut tiles and views, resize them, and add the damage the training needs, such as noise. Date read: 2026-12-25 for all of them. The files are pinned by hash in the training set's record, so a different download is noticed.
 
 A further 60 Poly Haven assets are used to choose between networks and to test them, never to train. We do not list them, so that the tests stay unseen.
 

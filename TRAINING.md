@@ -4,7 +4,7 @@ This page describes the training. The code that does it is private. The exact se
 
 ## What a network sees
 
-A network for games works on clips, not on single pictures. For each frame it reads the small picture the game drew, how far away things are, how they moved, and its own last picture. It also passes a small memory of its own from one frame to the next.
+A network for games works on clips, not on single pictures. For each frame it reads the small picture the game drew, how far away things are, how they moved, and the picture it made for the previous frame. It also carries a small internal memory from one frame to the next.
 
 It learns at five render sizes: 100%, 67%, 59%, 50% and 33% of the screen's width and height. One network handles all five.
 
@@ -20,11 +20,11 @@ No picture, frame or output of any other upscaler is used, neither as an input n
 
 ## What it is judged on
 
-The network's picture is compared with the true picture. The loss has these parts, and each network's settings say how much each part counts:
+The network's picture is compared with the true picture. The loss is the total error that training tries to reduce. It has these parts, and each network's settings say how much each part counts:
 
 - **Error.** How far each pixel's brightness is from the true one.
 - **Edges and fine detail.** The error in sharp places counts again.
-- **Steadiness.** The change from one frame to the next is compared with the true change. A real change costs nothing, and flicker does.
+- **Steadiness.** The change from one frame to the next is compared with the true change. Matching the true change adds no error. Flicker and other unwanted changes do.
 - **Colour**, and how steady the colour is. Only the newest runs have this part.
 
 All of these are plain differences from the true picture. The training uses no adversarial loss, so there is no second network that rewards a picture for looking real.
