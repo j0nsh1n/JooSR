@@ -31,7 +31,7 @@ All of these are plain differences from the true picture. The training uses no a
 
 ## A large network first
 
-We train a larger network first. It is meant as a teacher and will not be posted. The plan is that the smaller networks learn from the true pictures and from the larger network's answers.
+We train a larger network first. It is meant as a teacher and will not be posted. The plan is that the three networks we post learn from the true pictures and from the larger network's answers.
 
 ## What we made ourselves
 

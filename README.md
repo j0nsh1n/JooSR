@@ -2,7 +2,7 @@
 
 **State: experimental. No trained network is posted yet.**
 
-JooSR is a family of small neural networks that enlarge game frames, pictures and video. This repository is the home of the networks. It holds their licence, their model cards, how they are trained and what they are trained on.
+JooSR is a family of neural networks that enlarge game frames, pictures and video. This repository is the home of the networks. It holds their licence, their model cards, how they are trained and what they are trained on.
 
 ## What is open and what is not
 
